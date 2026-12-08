@@ -1,7 +1,7 @@
 ## Hi there! Welcome to my GitHub profile!  
 
 ### Hello !! My name's Hygor Costa
-### I'm a iOS Mobile and full-Stack Developer 👋👋👋.
+### I'm a Senior Mobile Eng and full-Stack Developer 👋👋👋.
 
 I have a passion for crafting elegant and efficient code, and my repositories reflect my commitment to delivering high-quality software solutions.  Please feel free to explore my repositories, which include projects ranging from mobile applications to web-based systems. If you find something that interests you, I welcome your contributions and feedback.  
 
